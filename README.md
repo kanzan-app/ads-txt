@@ -1,1 +1,1 @@
-# ads-txt
+google.com, pub-5955308782359967, DIRECT, f08c47fec0942fa0
